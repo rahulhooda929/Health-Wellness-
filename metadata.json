@@ -1,0 +1,7 @@
+{
+  "name": "Wellness Voice Companion",
+  "description": "A daily health and wellness voice companion powered by Gemini Live API. Tracks mood, energy, and goals with JSON persistence.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
